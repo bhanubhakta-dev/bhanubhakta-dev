@@ -32,7 +32,6 @@ Originally from Nepal 🇳🇵 · JLPT N1 · Building AI-powered web application
 | Project | Description | Tech |
 |---|---|---|
 | [expense-tracker](https://github.com/bhanubhakta-dev/expense-tracker) | Personal expense tracker with OCR receipt reading, ML categorization, and an LLM chat interface | HTML · OCR · LLM |
-| [lnf-system](https://github.com/bhanubhakta-dev/lnf-system) | Web system built with PHP | PHP |
 
 ### 🎯 Currently
 
