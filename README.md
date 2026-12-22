@@ -31,7 +31,7 @@ Originally from Nepal 🇳🇵 · JLPT N1 · Building AI-powered web application
 
 | Project | Description | Tech |
 |---|---|---|
-| [expense-tracker](https://github.com/bhanubhakta-dev/expense-tracker) | Personal expense tracker with OCR receipt reading, ML categorization, and an LLM chat interface | HTML · OCR · LLM |
+| [warikan-app](https://github.com/bhanubhakta-dev/warikan-app) | Japanese bill-splitting app (割り勘) — split expenses with friends, track who owes whom, and settle up easily | TypeScript |
 
 ### 🎯 Currently
 
